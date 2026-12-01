@@ -7850,7 +7850,10 @@
 "locked": 0,
 "vol_day": 1131971500.0,
 "high_after": 73.0,
-"low_after": 66.0
+"low_after": 66.0,
+"n_open": 68.0,
+"n_date": "2026-12-01",
+"iep_gap": 1.49
 },
 {
 "id": "2026-11-30:PARTY:TMPO",
@@ -7875,7 +7878,10 @@
 "locked": 0,
 "vol_day": 149053400.0,
 "high_after": 250.0,
-"low_after": 222.0
+"low_after": 222.0,
+"n_open": 248.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
 },
 {
 "id": "2026-11-30:PARTY:DKHH",
@@ -7899,7 +7905,10 @@
 "locked": 0,
 "vol_day": 97337200.0,
 "high_after": 112.0,
-"low_after": 100.0
+"low_after": 100.0,
+"n_open": 110.0,
+"n_date": "2026-12-01",
+"iep_gap": 2.8
 },
 {
 "id": "2026-11-30:BBS:PSDN",
@@ -7922,7 +7931,10 @@
 "high_after": 183.0,
 "low_after": 132.0,
 "result": -27.07,
-"win": 0
+"win": 0,
+"n_open": 129.0,
+"n_date": "2026-12-01",
+"iep_gap": -2.27
 },
 {
 "id": "2026-11-30:PARTY:SSTM",
@@ -7959,7 +7971,10 @@
 "high_after": 390.0,
 "low_after": 336.0,
 "result": 3.06,
-"win": 1
+"win": 1,
+"n_open": 352.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
 },
 {
 "id": "2026-11-30:PARTY:PART",
@@ -7996,7 +8011,10 @@
 "high_after": 96.0,
 "low_after": 88.0,
 "result": 0.66,
-"win": 1
+"win": 1,
+"n_open": 91.0,
+"n_date": "2026-12-01",
+"iep_gap": 3.41
 },
 {
 "id": "2026-11-30:PARTY:KAQI",
@@ -8022,7 +8040,10 @@
 "locked": 0,
 "vol_day": 31463900.0,
 "high_after": 65.0,
-"low_after": 60.0
+"low_after": 60.0,
+"n_open": 62.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
 },
 {
 "id": "2026-11-30:PARTY:FUTR",
@@ -8057,7 +8078,10 @@
 "high_after": 118.0,
 "low_after": 114.0,
 "result": -3.79,
-"win": 0
+"win": 0,
+"n_open": 122.0,
+"n_date": "2026-12-01",
+"iep_gap": 3.39
 },
 {
 "id": "2026-11-30:PARTY:DGNS",
@@ -8092,7 +8116,10 @@
 "high_after": 352.0,
 "low_after": 336.0,
 "result": 2.54,
-"win": 1
+"win": 1,
+"n_open": 350.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
 },
 {
 "id": "2026-11-30:PARTY:WMUU",
@@ -8118,7 +8145,10 @@
 "locked": 0,
 "vol_day": 360112800.0,
 "high_after": 53.0,
-"low_after": 48.0
+"low_after": 48.0,
+"n_open": 51.0,
+"n_date": "2026-12-01",
+"iep_gap": 2.0
 },
 {
 "id": "2026-11-30:ARA_TUTUP:TFCO",
@@ -8147,8 +8177,11 @@
 "vol_day": 129000.0,
 "high_after": 1360.0,
 "low_after": 1310.0,
-"result": null,
-"win": null
+"result": 17.25,
+"win": 1,
+"n_open": 1600.0,
+"n_date": "2026-12-01",
+"iep_gap": 17.65
 },
 {
 "id": "2026-11-30:BBS:SSTM",
@@ -8171,7 +8204,10 @@
 "high_after": 382.0,
 "low_after": 336.0,
 "result": -7.77,
-"win": 0
+"win": 0,
+"n_open": 352.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
 },
 {
 "id": "2026-11-30:PARTY:PICO",
@@ -8197,7 +8233,10 @@
 "locked": 0,
 "vol_day": 45550600.0,
 "high_after": 157.0,
-"low_after": 131.0
+"low_after": 131.0,
+"n_open": 140.0,
+"n_date": "2026-12-01",
+"iep_gap": 2.19
 },
 {
 "id": "2026-11-30:BBS:PART",
@@ -8220,7 +8259,10 @@
 "high_after": 96.0,
 "low_after": 86.0,
 "result": -3.7,
-"win": 0
+"win": 0,
+"n_open": 91.0,
+"n_date": "2026-12-01",
+"iep_gap": 3.41
 },
 {
 "id": "2026-11-30:PARTY:ICON",
@@ -8247,7 +8289,10 @@
 "high_after": 93.0,
 "low_after": 85.0,
 "result": null,
-"win": null
+"win": null,
+"n_open": 87.0,
+"n_date": "2026-12-01",
+"iep_gap": 1.16
 },
 {
 "id": "2026-11-30:BBS:KONI",
@@ -8269,8 +8314,11 @@
 "vol_day": 1047100.0,
 "high_after": 2030.0,
 "low_after": 1870.0,
-"result": null,
-"win": null
+"result": -3.48,
+"win": 0,
+"n_open": 1890.0,
+"n_date": "2026-12-01",
+"iep_gap": -6.9
 },
 {
 "id": "2026-11-30:ARA_TUTUP:KONI",
@@ -8299,8 +8347,11 @@
 "vol_day": 1047100.0,
 "high_after": 2030.0,
 "low_after": 1910.0,
-"result": null,
-"win": null
+"result": -7.3,
+"win": 0,
+"n_open": 1890.0,
+"n_date": "2026-12-01",
+"iep_gap": -6.9
 },
 {
 "id": "2026-11-30:ARA:KONI",
@@ -8322,8 +8373,11 @@
 "vol_day": 1047100.0,
 "high_after": 2030.0,
 "low_after": 1910.0,
-"result": null,
-"win": null
+"result": -7.3,
+"win": 0,
+"n_open": 1890.0,
+"n_date": "2026-12-01",
+"iep_gap": -6.9
 },
 {
 "id": "2026-11-30:PARTY:DGIK",
@@ -8349,7 +8403,10 @@
 "high_after": 182.0,
 "low_after": 168.0,
 "result": null,
-"win": null
+"win": null,
+"n_open": 171.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
 },
 {
 "id": "2026-11-30:PARTY:GDST",
@@ -8377,7 +8434,10 @@
 "high_after": 93.0,
 "low_after": 85.0,
 "result": null,
-"win": null
+"win": null,
+"n_open": 86.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
 },
 {
 "id": "2026-11-30:PARTY:LAND",
@@ -8402,7 +8462,10 @@
 "high_after": 43.0,
 "low_after": 41.0,
 "result": null,
-"win": null
+"win": null,
+"n_open": 41.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
 },
 {
 "id": "2026-11-30:PARTY:NIKL",
@@ -8430,7 +8493,10 @@
 "high_after": 159.0,
 "low_after": 146.0,
 "result": null,
-"win": null
+"win": null,
+"n_open": 149.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
 },
 {
 "id": "2026-11-30:BBS:SMBR",
@@ -8453,7 +8519,10 @@
 "high_after": 153.0,
 "low_after": 125.0,
 "result": -16.85,
-"win": 0
+"win": 0,
+"n_open": 128.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.79
 },
 {
 "id": "2026-11-30:PARTY:PPRO",
@@ -8478,7 +8547,10 @@
 "high_after": 14.0,
 "low_after": 13.0,
 "result": null,
-"win": null
+"win": null,
+"n_open": 13.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
 },
 {
 "id": "2026-11-30:PARTY:PPRE",
@@ -8506,7 +8578,10 @@
 "high_after": 80.0,
 "low_after": 68.0,
 "result": null,
-"win": null
+"win": null,
+"n_open": 71.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
 },
 {
 "id": "2026-11-30:PARTY:BBSS",
@@ -8540,6 +8615,373 @@
 "high_after": 85.0,
 "low_after": 82.0,
 "result": -0.4,
-"win": 0
+"win": 0,
+"n_open": 83.0,
+"n_date": "2026-12-01",
+"iep_gap": 0.0
+},
+{
+"id": "2026-12-01:PARTY:TAXI",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "08:58",
+"code": "TAXI",
+"band": "<200",
+"session": "pagi",
+"price_in": 10.0,
+"prev": 9.0,
+"ret_in": 11.11,
+"value_in": 619857000.0,
+"ara": 12,
+"ara_pct_in": 31.7,
+"stage": "WATCH",
+"from_high_in": 0.0,
+"tf": "1m"
+},
+{
+"id": "2026-12-01:PARTY:PART",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "09:01",
+"code": "PART",
+"band": "<200",
+"session": "pagi",
+"price_in": 97.0,
+"prev": 88.0,
+"ret_in": 10.23,
+"value_in": 1973203100.0,
+"ara": 118,
+"ara_pct_in": 29.2,
+"stage": "OUT",
+"from_high_in": -1.0,
+"tf": "1m",
+"t_corr": "09:05",
+"t_out": "09:04",
+"H": 98.0
+},
+{
+"id": "2026-12-01:PARTY:PICO",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "09:03",
+"code": "PICO",
+"band": "<200",
+"session": "pagi",
+"price_in": 161.0,
+"prev": 137.0,
+"ret_in": 17.52,
+"value_in": 893952500.0,
+"ara": 184,
+"ara_pct_in": 50.1,
+"stage": "FAILED",
+"from_high_in": 0.0,
+"tf": "1m",
+"t_corr": "09:11",
+"t_bounce": "09:22",
+"bounce_price": 161.0,
+"sl": 149,
+"tp1": 179,
+"tp2": 183,
+"H": 167.0,
+"broksum_ok": true,
+"broksum": "Broksum 2026-11-30: top 3 buyer XL, ZP, YB rata-rata 144 (+3.0% dari open 140) ✅",
+"t_fail": "10:17"
+},
+{
+"id": "2026-12-01:PARTY:SAPX",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "09:05",
+"code": "SAPX",
+"band": "200-5000",
+"session": "pagi",
+"price_in": 316.0,
+"prev": 272.0,
+"ret_in": 16.18,
+"value_in": 699055200.0,
+"ara": 340,
+"ara_pct_in": 64.7,
+"stage": "OUT",
+"from_high_in": 0.0,
+"tf": "1m",
+"t_corr": "09:11",
+"t_out": "09:10",
+"H": 324.0
+},
+{
+"id": "2026-12-01:BBS:SAPX",
+"setup": "BBS",
+"date": "2026-12-01",
+"time_in": "09:07",
+"code": "SAPX",
+"band": "200-5000",
+"session": "pagi",
+"price_in": 320.0,
+"prev": 272.0,
+"ret_in": 17.65,
+"value_in": 1273600000.0,
+"ara": 340,
+"ara_pct_in": 70.6,
+"stage": "SIGNAL"
+},
+{
+"id": "2026-12-01:PARTY:AREA",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "09:13",
+"code": "AREA",
+"band": "200-5000",
+"session": "pagi",
+"price_in": 236.0,
+"prev": 214.0,
+"ret_in": 10.28,
+"value_in": 554812400.0,
+"ara": 266,
+"ara_pct_in": 41.1,
+"stage": "OUT",
+"from_high_in": -4.8,
+"tf": "1m",
+"t_corr": "09:21",
+"t_out": "09:25",
+"H": 252.0
+},
+{
+"id": "2026-12-01:PARTY:TRON",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "09:15",
+"code": "TRON",
+"band": "<200",
+"session": "pagi",
+"price_in": 86.0,
+"prev": 80.0,
+"ret_in": 7.5,
+"value_in": 1884930800.0,
+"ara": 108,
+"ara_pct_in": 21.4,
+"stage": "OUT",
+"from_high_in": 0.0,
+"tf": "1m",
+"t_corr": "09:37",
+"t_out": "10:14",
+"H": 86.0
+},
+{
+"id": "2026-12-01:PARTY:HRME",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "09:17",
+"code": "HRME",
+"band": "<200",
+"session": "pagi",
+"price_in": 55.0,
+"prev": 51.0,
+"ret_in": 7.84,
+"value_in": 705380500.0,
+"ara": 68,
+"ara_pct_in": 22.4,
+"stage": "FAILED",
+"from_high_in": -1.8,
+"tf": "1m",
+"t_corr": "09:23",
+"t_bounce": "09:32",
+"bounce_price": 55.0,
+"sl": 52,
+"tp1": 57,
+"tp2": 59,
+"H": 56.0,
+"broksum_ok": true,
+"broksum": "Broksum 2026-11-30: top 3 buyer PD, YP, LG rata-rata 52 (-1.0% dari open 52) ✅",
+"t_fail": "09:56"
+},
+{
+"id": "2026-12-01:PARTY:FUTR",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "09:30",
+"code": "FUTR",
+"band": "<200",
+"session": "pagi",
+"price_in": 127.0,
+"prev": 118.0,
+"ret_in": 7.63,
+"value_in": 2089899300.0,
+"ara": 159,
+"ara_pct_in": 21.8,
+"stage": "SKIP",
+"from_high_in": 0.0,
+"tf": "1m",
+"t_corr": "09:34",
+"t_bounce": "10:54",
+"bounce_price": 154.0,
+"H": 128.0,
+"broksum_ok": false,
+"broksum": "Broksum 2026-11-30: top 3 buyer ZP, CC, XL rata-rata 114 (-6.6% dari open 122) ❌"
+},
+{
+"id": "2026-12-01:PARTY:KREN",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "09:57",
+"code": "KREN",
+"band": "<200",
+"session": "pagi",
+"price_in": 13.0,
+"prev": 12.0,
+"ret_in": 8.33,
+"value_in": 505038300.0,
+"ara": 16,
+"ara_pct_in": 23.8,
+"stage": "WATCH",
+"from_high_in": 0.0,
+"tf": "1m"
+},
+{
+"id": "2026-12-01:PARTY:SEMA",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "09:57",
+"code": "SEMA",
+"band": "200-5000",
+"session": "pagi",
+"price_in": 314.0,
+"prev": 292.0,
+"ret_in": 7.53,
+"value_in": 1902902800.0,
+"ara": 364,
+"ara_pct_in": 30.1,
+"stage": "BOUNCE",
+"from_high_in": 0.0,
+"tf": "1m",
+"t_corr": "10:02",
+"t_bounce": "11:04",
+"bounce_price": 326.0,
+"sl": 302,
+"tp1": 344,
+"tp2": 356,
+"H": 314.0,
+"broksum_ok": true,
+"broksum": "Broksum 2026-11-30: top 3 buyer YU, CC, PD rata-rata 285 (-3.1% dari open 294) ✅",
+"brk": 1
+},
+{
+"id": "2026-12-01:BBS:FUTR",
+"setup": "BBS",
+"date": "2026-12-01",
+"time_in": "10:00",
+"code": "FUTR",
+"band": "<200",
+"session": "pagi",
+"price_in": 147.0,
+"prev": 118.0,
+"ret_in": 24.58,
+"value_in": 16086989100.0,
+"ara": 159,
+"ara_pct_in": 70.2,
+"stage": "SIGNAL"
+},
+{
+"id": "2026-12-01:PARTY:BACH",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "10:08",
+"code": "BACH",
+"band": "200-5000",
+"session": "pagi",
+"price_in": 220.0,
+"prev": 202.0,
+"ret_in": 8.91,
+"value_in": 720984000.0,
+"ara": 252,
+"ara_pct_in": 35.6,
+"stage": "OUT",
+"from_high_in": -0.9,
+"tf": "1m",
+"t_corr": "10:14",
+"t_out": "10:15",
+"H": 224.0
+},
+{
+"id": "2026-12-01:PARTY:ICON",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "10:25",
+"code": "ICON",
+"band": "<200",
+"session": "pagi",
+"price_in": 93.0,
+"prev": 86.0,
+"ret_in": 8.14,
+"value_in": 1402616700.0,
+"ara": 116,
+"ara_pct_in": 23.3,
+"stage": "BOUNCE",
+"from_high_in": -1.1,
+"tf": "1m",
+"t_corr": "10:28",
+"t_bounce": "10:33",
+"bounce_price": 94.0,
+"sl": 88,
+"tp1": 99,
+"tp2": 102,
+"H": 94.0,
+"broksum_ok": true,
+"broksum": "Broksum 2026-11-30: top 3 buyer YP, AZ, IF rata-rata 89 (+2.2% dari open 87) ✅"
+},
+{
+"id": "2026-12-01:PARTY:DYAN",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "11:07",
+"code": "DYAN",
+"band": "<200",
+"session": "pagi",
+"price_in": 75.0,
+"prev": 70.0,
+"ret_in": 7.14,
+"value_in": 508725000.0,
+"ara": 94,
+"ara_pct_in": 20.4,
+"stage": "WATCH",
+"from_high_in": 0.0,
+"tf": "1m",
+"t_corr": "11:25"
+},
+{
+"id": "2026-12-01:PARTY:WINR",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "11:14",
+"code": "WINR",
+"band": "<200",
+"session": "pagi",
+"price_in": 16.0,
+"prev": 14.0,
+"ret_in": 14.29,
+"value_in": 500110400.0,
+"ara": 18,
+"ara_pct_in": 40.8,
+"stage": "WATCH",
+"from_high_in": 0.0,
+"tf": "1m",
+"t_corr": "11:19"
+},
+{
+"id": "2026-12-01:PARTY:DGNS",
+"setup": "PARTY",
+"date": "2026-12-01",
+"time_in": "11:32",
+"code": "DGNS",
+"band": "200-5000",
+"session": "pagi",
+"price_in": 376.0,
+"prev": 350.0,
+"ret_in": 7.43,
+"value_in": 1678426400.0,
+"ara": 436,
+"ara_pct_in": 29.7,
+"stage": "WATCH",
+"from_high_in": 0.0,
+"tf": "1m"
 }
 ]
